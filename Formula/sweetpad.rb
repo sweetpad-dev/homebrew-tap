@@ -1,9 +1,9 @@
 class Sweetpad < Formula
   desc "Build, run, and explore Xcode projects from the terminal"
   homepage "https://github.com/sweetpad-dev/sweetpad"
-  version "0.1.23"
-  url "https://github.com/sweetpad-dev/sweetpad/releases/download/cli-v0.1.23/sweetpad-cli-0.1.23-macos-universal.tar.gz"
-  sha256 "f3d7fe6d93f0b3fc1ce4ea1cc5e0ad881757630f6fcb7deb8b3210438e44daf2"
+  version "0.1.24"
+  url "https://github.com/sweetpad-dev/sweetpad/releases/download/cli-v0.1.24/sweetpad-cli-0.1.24-macos-universal.tar.gz"
+  sha256 "30699db1f88df197d2ad501772187f5f8545d6409184b8bd9ce2ee260206488c"
   license "MIT"
 
   depends_on :macos
